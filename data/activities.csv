@@ -1,0 +1,87 @@
+activity_id,destination_name,activity_name,category,duration_hours,cost_per_person,rating,popularity,opening_time,closing_time,is_outdoor,weather_dependency,latitude,longitude,description,closed_days
+1,Coorg,Abbey Falls,Nature,1.5,50,4.6,0.9,09:00,17:00,1,High,12.454,75.7197,Spectacular roaring waterfall nestled amidst private coffee plantations and spice estates.,None
+2,Coorg,Madikeri Fort & Museum,Heritage,1.5,25,4.3,0.78,10:00,17:30,0,Low,12.4244,75.7382,"17th-century historical fort housing a palace, museum, and stone elephant statues.",Monday
+3,Coorg,Raja's Seat Sunset View,Relaxation,1.5,30,4.7,0.92,06:00,20:00,1,High,12.418,75.736,Picturesque seasonal garden where Kodagu kings enjoyed panoramic sunset hill views.,None
+4,Coorg,Coffee Plantation & Roasting Tour,Food,2.0,300,4.8,0.85,09:30,16:30,0,Medium,12.435,75.748,"Aromatic guided estate walk discovering Arabica beans, harvesting, and artisanal cupping.",None
+5,Coorg,Namdroling Monastery (Golden Temple),Temples,2.0,0,4.8,0.95,09:00,18:00,0,Low,12.429,75.962,Magnificent Tibetan Buddhist teaching center adorned with grand 40-foot gilded statues.,None
+6,Coorg,Dubare Elephant Camp,Wildlife,2.5,200,4.5,0.88,09:00,17:00,1,High,12.368,75.904,"Kaveri riverfront camp offering elephant bathing, feeding, and tranquil boat crossings.",None
+7,Coorg,Tadiandamol Peak Trek,Adventure,4.5,150,4.9,0.82,06:00,16:00,1,High,12.213,75.608,Exhilarating trek through shola grasslands to Coorg's highest mountain summit.,None
+8,Coorg,Kodava Heritage Living Experience,Heritage,2.0,250,4.7,0.75,10:00,18:00,0,Low,12.415,75.74,"Indoor cultural center showcasing indigenous Kodagu customs, traditional weapons, and attire.",None
+9,Bengaluru,Lalbagh Botanical Gardens,Nature,2.0,30,4.6,0.92,06:00,19:00,1,High,12.9507,77.5848,Historic 240-acre botanical haven with a century-old London-inspired glass house.,None
+10,Bengaluru,Bangalore Palace,Heritage,2.0,250,4.4,0.88,10:00,17:30,0,Low,12.9988,77.5921,"Tudor-style royal estate with fortified towers, stained glass, and royal hunting memorabilia.",None
+11,Bengaluru,Visvesvaraya Industrial & Tech Museum,Heritage,2.5,85,4.7,0.85,10:00,18:00,0,Low,12.9752,77.596,"Interactive science museum with engine dioramas, space models, and hands-on physics halls.",Monday
+12,Bengaluru,Commercial Street & MG Road Shopping,Shopping,2.5,0,4.5,0.9,11:00,21:00,0,Low,12.9822,77.6083,"Vibrant shopping boulevard packed with silk sarees, quirky handicrafts, and fashion boutiques.",None
+13,Bengaluru,VV Puram Food Street Trail,Food,2.0,250,4.8,0.95,17:30,22:30,0,Medium,12.952,77.578,"Legendary gastronomic food street famed for hot dosa, paddus, rasgulla chaat, and sweets.",None
+14,Bengaluru,Bannerghatta Biological Park Safari,Wildlife,3.5,400,4.5,0.89,09:30,17:00,1,High,12.8,77.577,Sprawling conservation reserve with lion and tiger safari plus butterfly sanctuary.,None
+15,Bengaluru,Cubbon Park Morning Walk,Relaxation,1.5,0,4.6,0.87,06:00,20:00,1,Medium,12.9738,77.5906,"Serene green lung of the city shaded by bamboo groves, colonial statues, and red stone libraries.",None
+16,Mysuru,Mysore Palace Tour,Heritage,2.5,100,4.9,0.98,10:00,17:30,0,Low,12.3052,76.6552,Opulent Indo-Saracenic royal palace with stained-glass ceilings and golden throne room.,None
+17,Mysuru,Chamundi Hills & Sri Chamundeshwari Temple,Temples,2.0,0,4.7,0.92,07:30,21:00,1,Medium,12.2727,76.6713,"Sacred ancient temple atop Chamundi hill overlooking the historic city, flanked by giant Nandi.",None
+18,Mysuru,Brindavan Gardens Musical Fountain,Relaxation,2.0,50,4.4,0.9,06:30,21:00,1,High,12.423,76.572,Terraced ornamental garden adjacent to the Krishnarajasagara dam with synchronised fountains.,None
+19,Mysuru,Devaraja Market Walking Tour,Shopping,1.5,0,4.6,0.86,07:00,20:30,0,Low,12.309,76.651,"Historic 19th-century marketplace bursting with sandalwood, vibrant Mysore silk, flowers, and spices.",None
+20,Mysuru,Jayachamarajendra Art Gallery (Jaganmohan Palace),Heritage,2.0,75,4.5,0.8,08:30,17:30,0,Low,12.307,76.649,Royal palace gallery housing historic paintings by Raja Ravi Varma and classical artefacts.,Monday
+21,Mysuru,Mysore Sandalwood Oil & Silk Factory,Shopping,1.5,100,4.4,0.76,09:30,17:00,0,Low,12.29,76.638,Government-run artisanal hub displaying authentic silk weaving looms and pure sandalwood extraction.,Monday
+22,Hampi,Virupaksha Temple Complex,Temples,2.0,25,4.8,0.95,06:00,18:30,1,Medium,15.3353,76.46,"Sacred 7th-century living shrine honoring Lord Shiva, featuring an iconic 160-foot gopuram.",None
+23,Hampi,Vijaya Vittala Temple & Stone Chariot,Heritage,2.5,50,4.9,0.98,08:30,17:30,1,High,15.337,76.478,Architectural masterpiece famous for its monolithic stone chariot and resonant musical pillars.,None
+24,Hampi,Matanga Hill Sunrise Trek,Photography,2.0,0,4.9,0.91,05:30,18:30,1,High,15.333,76.467,Highest vantage point in Hampi delivering mesmerizing 360-degree vistas over river and ruins.,None
+25,Hampi,Lotus Mahal & Elephant Stables,Heritage,1.5,40,4.7,0.89,08:00,18:00,1,Low,15.32,76.468,Indo-Islamic royal enclosure showcasing arched symmetrical vaults and zenana enclosures.,None
+26,Hampi,Coracle Boat Ride on Tungabhadra,Adventure,1.0,200,4.7,0.85,08:00,17:30,1,High,15.338,76.462,Thrilling drift in circular hand-woven wicker boats amidst ancient boulders and riverside shrines.,None
+27,Hampi,Archaeological Museum Kamalapura,Heritage,1.5,30,4.4,0.72,10:00,17:00,0,Low,15.295,76.48,"Curated indoor museum exhibiting miniature sculptures, Vijayanagara coins, and architectural models.",Monday
+28,Gokarna,Om Beach & Cliff Walk,Beaches,2.5,0,4.8,0.94,06:00,19:00,1,High,14.5186,74.315,Iconic beach naturally contoured like the sacred OM symbol with rocky headlands and seaside cafes.,None
+29,Gokarna,Mahabaleshwar Temple & Kotiteertha,Temples,1.5,0,4.7,0.9,06:00,20:30,0,Low,14.5427,74.3168,Revered coastal Hindu pilgrimage site housing the ancient sacred Atmalinga stone.,None
+30,Gokarna,Kudle Beach Sunset & Yoga,Relaxation,2.0,0,4.7,0.91,06:00,19:30,1,High,14.529,74.316,"Laid-back crescent-shaped cove renowned for golden sunsets, yoga retreats, and sound of surf.",None
+31,Gokarna,Half Moon Beach Sea Kayaking,Adventure,2.0,500,4.6,0.83,07:00,17:00,1,High,14.511,74.322,Paddle through gentle Arabian Sea swells between secluded cliffside coves.,None
+32,Gokarna,Mirjan Fort Exploration,Heritage,1.5,0,4.5,0.79,09:00,17:30,1,Medium,14.498,74.421,"Historic laterite bastion covered in monsoon moss, high double-walls, and circular watchtowers.",None
+33,Chikmagalur,Mullayanagiri Peak Hike,Adventure,3.0,0,4.9,0.95,06:00,17:00,1,High,13.391,75.721,The highest peak in Karnataka offering sweeping cloud vistas and cool breezy ridge trails.,None
+34,Chikmagalur,Baba Budangiri & Dattatreya Peetha,Heritage,2.0,0,4.6,0.87,08:00,17:00,1,Medium,13.422,75.768,"Spiritual mountain cave shrine revered by both Hindus and Muslims, surrounded by rolling hills.",None
+35,Chikmagalur,Hebbe Falls Jeep Safari,Nature,3.0,400,4.7,0.89,09:00,16:30,1,High,13.541,75.725,Rugged forest jeep journey through dense coffee valleys leading to a two-tiered cascade.,None
+36,Chikmagalur,Coffee Yatra Museum,Food,1.5,50,4.5,0.8,10:00,17:30,0,Low,13.31,75.78,Engaging indoor museum tracing the historical arrival of coffee beans to India via Baba Budan.,Monday
+37,Chikmagalur,Bhirembudi Estate Walk & Tasting,Relaxation,2.0,200,4.7,0.82,09:30,16:30,0,Medium,13.325,75.76,Peaceful private estate stroll sampling fresh Arabica brews and learning eco-shade farming.,None
+38,Ooty,Nilgiri Mountain Railway Toy Train,Heritage,2.5,200,4.8,0.96,07:15,18:00,0,Low,11.408,76.702,"UNESCO World Heritage steam locomotive ride chugging through tunnels, bridges, and emerald slopes.",None
+39,Ooty,Ooty Botanical Gardens,Nature,2.0,50,4.6,0.93,07:00,18:30,1,High,11.418,76.711,"Lush 55-acre terraced garden established in 1848, harboring rare exotic flora and a fossilized tree trunk.",None
+40,Ooty,Doddabetta Peak & Telescope House,Photography,1.5,30,4.5,0.91,07:00,18:00,1,High,11.401,76.737,Highest vantage point in the Nilgiri Mountains presenting panoramic valley views.,None
+41,Ooty,Tea Factory & Chocolate Museum,Food,1.5,50,4.6,0.88,09:00,18:30,0,Low,11.42,76.73,Sweet indoor sensory tour watching tea leaf oxidation and sampling handmade artisan chocolates.,Monday
+42,Ooty,Pykara Lake & Waterfalls Speed Boating,Adventure,2.0,350,4.7,0.87,09:30,17:00,1,High,11.488,76.602,Scenic reservoir surrounded by Toda settlements offering exhilarating motorboat rides.,None
+43,Goa,Basilica of Bom Jesus,Heritage,1.5,0,4.8,0.96,09:00,18:30,0,Low,15.5009,73.9116,UNESCO World Heritage baroque church in Old Goa enshrining the mortal remains of St. Francis Xavier.,None
+44,Goa,Baga & Calangute Beach Watersports,Adventure,3.0,800,4.6,0.95,08:30,18:00,1,High,15.5553,73.7517,"Lively coastline offering parasailing, jet skiing, banana boat rides, and seaside shacks.",None
+45,Goa,Aguada Fort & Lighthouse,Heritage,2.0,50,4.6,0.92,09:30,17:30,1,Medium,15.4926,73.7737,Well-preserved 17th-century Portuguese fortress commanding panoramic views of Mandovi bay.,None
+46,Goa,Sahakari Spice Farm Tour & Buffet,Food,2.5,500,4.7,0.88,09:30,16:00,0,Medium,15.418,74.028,"Aromatic indoor-outdoor plantation tour with betel nut climbing, organic lunch, and spice tasting.",None
+47,Goa,Anjuna Flea Market & Beach Shacks,Shopping,2.5,0,4.5,0.89,10:00,20:00,1,Medium,15.578,73.742,"Iconic bohemian marketplace filled with Tibetan jewelry, breezy resort wear, and live music.",None
+48,Goa,Dudhsagar Waterfalls Trek & Jeep Trip,Nature,4.5,600,4.9,0.94,07:00,16:00,1,High,15.3144,74.3143,Majestic 4-tiered white water cataract tumbling 310 meters down the Western Ghats.,None
+49,Munnar,Eravikulam National Park Safari,Wildlife,3.0,200,4.8,0.94,07:30,16:00,1,High,10.15,77.06,High-altitude sanctuary home to the endangered Nilgiri Tahr and wild Neelakurinji blooms.,None
+50,Munnar,Tata Tea Museum & Factory,Heritage,1.5,125,4.6,0.88,09:00,17:00,0,Low,10.089,77.062,Insightful museum demonstrating vintage roller machines and orthodox tea leaf manufacturing.,Monday
+51,Munnar,Mattupetty Dam & Eco Point,Nature,2.0,50,4.5,0.9,09:00,18:00,1,High,10.106,77.124,"Scenic concrete gravity reservoir surrounded by tea slopes, featuring natural acoustic echo resonance.",None
+52,Munnar,Kolukkumalai Sunrise Jeep Safari,Adventure,3.5,650,4.9,0.92,04:30,12:00,1,High,10.13,77.21,Bumpy 4x4 ascent to the world's highest organic tea plantation for an ethereal ocean of clouds.,None
+53,Munnar,Punarjani Traditional Kathakali & Kalaripayattu,Heritage,2.0,400,4.8,0.87,17:00,20:00,0,Low,10.052,77.042,Enthralling indoor theater staging Kerala classical dance-drama and martial arts defense feats.,None
+54,Wayanad,Edakkal Caves Prehistoric Petroglyphs,Heritage,2.5,50,4.6,0.91,09:00,16:00,1,High,11.628,76.236,"Prehistoric rock shelters etched with Stone Age human figures, wheels, and ancient scripts.",None
+55,Wayanad,Banasura Sagar Dam Speedboat,Adventure,2.0,250,4.7,0.9,09:00,17:30,1,High,11.67,75.957,"The largest earthen dam in India with picturesque sunken islets, speedboat rides, and ziplining.",None
+56,Wayanad,Wayanad Wildlife Sanctuary Jeep Safari,Wildlife,3.0,300,4.6,0.88,07:00,16:30,1,High,11.68,76.36,"Dense tropical forest safari spotting wild Asian elephant herds, spotted deer, and gaurs.",None
+57,Wayanad,Soochipara (Sentinel Rock) Waterfalls,Nature,2.5,80,4.6,0.89,09:00,17:00,1,High,11.512,76.162,Three-tiered cascade gushing into a natural pool surrounded by dense evergreen rainforest.,None
+58,Wayanad,Uravu Bamboo Village Workshop,Shopping,1.5,100,4.5,0.76,10:00,17:00,0,Low,11.61,76.08,Inspiring indoor artisanal collective carving eco-friendly bamboo artifacts and home decor.,None
+59,Udupi,Sri Krishna Temple & Kanakana Kindi,Temples,1.5,0,4.9,0.97,05:30,21:00,0,Low,13.3409,74.7521,World-famous 13th-century Matha founded by Madhvacharya where deity is viewed via an ornate silver window.,None
+60,Udupi,St. Mary's Island Ferry & Basalt Rock Formations,Nature,3.0,300,4.8,0.93,09:00,17:00,1,High,13.379,74.672,Geological wonder island featuring hexagonal columnar basaltic lava pillars and shell beaches.,None
+61,Udupi,Malpe Beach & Sea Walk,Beaches,2.0,0,4.7,0.92,06:00,20:00,1,High,13.355,74.701,"Golden coastal strip with peaceful sea walkway, camel rides, and fresh seafood stalls.",None
+62,Udupi,Mitra Samaj Traditional Udupi Cuisine,Food,1.0,150,4.8,0.9,07:00,21:00,0,Low,13.342,74.751,"Iconic heritage restaurant serving authentic wood-fired masala dosas, filter coffee, and goli baje.",None
+63,Udupi,Hasta Shilpa Heritage Village Museum,Heritage,2.0,200,4.7,0.82,10:00,17:00,0,Low,13.36,74.786,Remarkable open-air & indoor architectural museum preserving restored traditional timber houses.,Monday
+64,Jaipur,Amber Fort & Sheesh Mahal,Heritage,3.0,200,4.9,0.98,08:00,18:00,1,Medium,26.9855,75.8513,"Regal hilltop fortress featuring mirror-inlaid palaces, marble pavilions, and Maota Lake reflections.",None
+65,Jaipur,Hawa Mahal (Palace of Winds),Photography,1.5,50,4.7,0.95,09:00,17:00,0,Low,26.9239,75.8267,Iconic honeycomb facade boasting 953 ornate jharokhas built for royal women to observe festivals.,None
+66,Jaipur,City Palace & Maharaja Sawai Man Singh II Museum,Heritage,2.5,300,4.8,0.93,09:30,17:30,0,Low,26.9258,75.8237,"Lavish royal residence blending Mughal and Rajput architecture, historic courtyards, and weaponry.",Monday
+67,Jaipur,Johari & Bapu Bazaar Shopping Trail,Shopping,2.5,0,4.6,0.92,10:30,20:30,0,Low,26.92,75.82,"Vibrant alleys famous for precious gemstones, silver jewelry, bandhani sarees, and mojari shoes.",None
+68,Jaipur,Chokhi Dhani Cultural Village & Rajasthani Thali,Food,3.5,900,4.8,0.94,17:30,23:00,0,Medium,26.766,75.836,"Folk resort celebrating Rajasthan's vibrant culture with puppet shows, camel rides, and royal feasts.",None
+69,Delhi,Red Fort (Lal Qila) & Light Show,Heritage,2.5,50,4.7,0.97,09:30,17:30,1,Medium,28.6562,77.241,Magnificent red sandstone citadel of the Mughal emperors with Diwan-i-Khas and royal hammams.,None
+70,Delhi,Qutub Minar & Iron Pillar Complex,Heritage,2.0,50,4.8,0.95,07:00,18:00,1,Medium,28.5244,77.1855,UNESCO World Heritage site with the 73-meter victory minaret and 1600-year rust-resistant iron pillar.,None
+71,Delhi,Chandni Chowk Street Food Walk & Paranthe Wali Gali,Food,2.5,250,4.8,0.96,10:00,21:00,0,Low,28.6506,77.2303,"Centuries-old culinary maze serving stuffed parathas, jalebis, dahi bhalla, and spiced chaat.",None
+72,Delhi,National Museum of India,Heritage,2.5,50,4.7,0.85,10:00,18:00,0,Low,28.6118,77.2193,"Premier cultural institution exhibiting Harappan relics, Buddhist artifacts, and miniature paintings.",Monday
+73,Delhi,Humayun's Tomb & Sunder Nursery,Photography,2.0,50,4.8,0.92,06:00,18:00,1,High,28.5933,77.2507,Exquisite garden tomb precursor to the Taj Mahal surrounded by tranquil Mughal waterways.,None
+74,Agra,Taj Mahal Sunrise Tour,Heritage,3.0,250,5.0,0.99,06:00,18:30,1,Medium,27.1751,78.0421,"Immortal white marble mausoleum of Mumtaz Mahal and Shah Jahan, recognized as a Wonder of the World.",Friday
+75,Agra,Agra Fort & Diwan-e-Aam,Heritage,2.0,50,4.7,0.94,06:00,18:00,1,Medium,27.1795,78.0211,Massive red sandstone fortified palace where Shah Jahan spent his final years gazing at the Taj Mahal.,None
+76,Agra,Kinari Bazaar Petha & Leather Shopping,Shopping,2.0,0,4.4,0.86,10:30,20:30,0,Low,27.185,78.016,Bustling historical bazaar famed for Agra's authentic ash-gourd petha sweet and leather handicrafts.,None
+77,Agra,Mehtab Bagh Sunset Taj View,Photography,1.5,25,4.6,0.89,06:00,18:30,1,High,27.18,78.045,Mughal moonlight pleasure garden across Yamuna river providing iconic unobstructed Taj Mahal sunset angles.,None
+78,Hyderabad,Charminar & Laad Bazaar,Heritage,2.0,25,4.7,0.97,09:30,17:30,1,Medium,17.3616,78.4747,Iconic 1591 monument with four towering minarets fringed by the glittering glass bangle bazaar.,None
+79,Hyderabad,Golconda Fort Sound & Light Show,Heritage,2.5,50,4.8,0.94,09:00,17:30,1,Medium,17.3833,78.4011,"Formidable citadel famous for diamond trade vaults, brilliant acoustic engineering, and bastion views.",None
+80,Hyderabad,Salar Jung Museum,Heritage,3.0,50,4.8,0.91,10:00,17:00,0,Low,17.3713,78.4804,"One of the world's largest individual artifact collections, featuring the Veiled Rebecca and musical clock.",Monday
+81,Hyderabad,Paradise & Bawarchi Hyderabadi Biryani Feast,Food,1.5,350,4.8,0.98,11:30,23:00,0,Low,17.441,78.487,Legendary culinary indulgence in slow-cooked aromatic basmati rice with tender spiced mutton or chicken.,None
+82,Hyderabad,Hussain Sagar Lake & Buddha Statue Boat Cruise,Relaxation,2.0,100,4.5,0.89,08:00,21:00,1,High,17.4239,78.4738,Heart-shaped lake holding a massive monolithic granite Buddha statue at Gibraltar rock.,None
+83,Alleppey,Vembanad Lake Houseboat Day Cruise,Relaxation,4.0,1200,4.9,0.97,11:00,17:00,0,Medium,9.4981,76.3388,Traditional kettuvallam cruise gently gliding through lotus-draped canals with fresh karimeen lunch.,None
+84,Alleppey,Marari Beach Sunset & Coconut Groves,Beaches,2.0,0,4.7,0.89,06:00,19:00,1,High,9.6,76.3,"Quiet, uncommercialized coastal sanctuary with swaying palms and soft white sands.",None
+85,Alleppey,Revi Karunakaran Memorial Museum,Heritage,1.5,150,4.5,0.78,09:00,17:00,0,Low,9.492,76.332,"Elite private collection of Swarovski crystals, porcelain, ivory relics, and Tanjore paintings.",Monday
+86,Alleppey,Kayaking in Kuttanad Village Canals,Adventure,2.5,400,4.8,0.88,07:00,16:00,1,High,9.45,76.38,Paddle gently beneath village footbridges witnessing paddy farming below sea level.,None
